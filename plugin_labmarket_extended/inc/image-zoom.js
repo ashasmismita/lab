@@ -1,0 +1,1 @@
+jQuery(function($){ $('.product img').on('click', function(){ /* placeholder zoom handler */ }); });

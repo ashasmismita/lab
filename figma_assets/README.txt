@@ -1,0 +1,1 @@
+Import these SVG files into Figma as images or layers. They are high-level mockups to start from.
